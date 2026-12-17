@@ -1,11 +1,11 @@
 # Fastest Log Secret Redactor: Mask PII & Keys
 
-![make.fun](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f.svg)
-![rank](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/rizalarkana77/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f-remake/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/rizalarkana77/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f-remake/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f.svg)](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f)
+[![rank](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/rizalarkana77/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f-remake/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f)
+[![reward](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/rizalarkana77/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f-remake/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f)
 
-Entry for the make.fun bounty "Fastest Log Secret Redactor: Mask PII & Keys":
-https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f
+Entry for the [make.fun](https://make.fun) bounty
+["Fastest Log Secret Redactor: Mask PII & Keys"](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f).
 
 `main.ts` (Node.js 22, standard library only) reads the log from
 `/input/<id>.in`, writes the sanitized log to `/output/<id>.out`, and leaves

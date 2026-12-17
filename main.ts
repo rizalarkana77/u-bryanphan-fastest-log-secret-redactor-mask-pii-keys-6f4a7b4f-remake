@@ -22,13 +22,12 @@ function redact(text) {
     .replace(CARDS, '[CARD]');
 }
 
+// Grading puts exactly one <id>.in file in /input; the public sample
+// check instead pipes stdin, which is the fallback when /input is absent.
 let name = null;
 try {
   const entries = readdirSync('/input');
-  for (const entry of entries) {
-    if (entry.endsWith('.in')) { name = entry; break; }
-  }
-  if (name === null && entries.length > 0) name = entries[0];
+  name = entries.find((entry) => entry.endsWith('.in')) ?? entries[0] ?? null;
 } catch {
   name = null;
 }
